@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grade 12 Maths — 2025 EUEE · Questions & Worked Solutions</title>
+<meta name="description" content="Ethiopian Grade 12 Mathematics entrance exam (2017 E.C. / 2025), Natural Science: the full 50-question paper plus the official answer key and worked solutions. Amharic and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;600&family=Noto+Sans+Ethiopic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#0D0E12; --surface:#121317; --line:rgba(129,209,240,.18);
+  --accent:#81D1F0; --secondary:#FFB77D; --text:#E3E2E8; --muted:#717885;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--ground);color:var(--text);
+  font-family:"DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{background-image:linear-gradient(rgba(129,209,240,.035) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(129,209,240,.035) 1px,transparent 1px);
+ background-size:44px 44px;background-position:center top}
+.wrap{max-width:880px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;gap:12px;padding:26px 0}
+.sigil{font-family:"Noto Sans Ethiopic",serif;color:var(--accent);font-size:30px;
+  line-height:1;text-shadow:0 0 18px rgba(129,209,240,.45)}
+.wordmark{font-family:"Cinzel",serif;letter-spacing:.14em;font-size:13px;color:var(--text)}
+.wordmark small{display:block;font-family:"Noto Sans Ethiopic",serif;font-size:10px;
+  letter-spacing:0;color:var(--muted);margin-top:3px}
+.hero{padding:34px 0 8px}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--secondary);margin:0 0 14px}
+h1{font-family:"Cinzel",serif;font-weight:700;font-size:clamp(30px,6vw,46px);
+  line-height:1.12;margin:0 0 10px}
+h1 .am{display:block;font-family:"Noto Sans Ethiopic",serif;font-weight:600;
+  font-size:clamp(20px,3.6vw,26px);color:var(--accent);margin-top:10px;opacity:.92}
+.lede{font-size:17px;line-height:1.6;color:#c9c8d0;max-width:62ch;margin:14px 0 26px}
+.lede b{color:var(--text)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 34px}
+.btn{display:inline-block;min-height:48px;padding:14px 22px;border-radius:10px;
+  font-weight:700;font-size:15px;text-decoration:none;transition:transform .2s cubic-bezier(.2,.8,.2,1),
+  box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--accent);color:#07161d;box-shadow:0 0 0 1px rgba(129,209,240,.4),
+  0 8px 30px rgba(129,209,240,.18)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--text)}
+.btn small{font-family:"Noto Sans Ethiopic",serif;display:block;font-weight:400;font-size:10.5px;
+  opacity:.7;margin-top:2px}
+.btn:focus-visible{outline:2px solid var(--secondary);outline-offset:3px}
+.meta{display:flex;flex-wrap:wrap;gap:26px;padding:18px 0;border-top:1.5px solid var(--line);
+  border-bottom:1.5px solid var(--line);margin:8px 0 40px}
+.meta div{flex:1 1 120px}
+.meta .k{font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--muted)}
+.meta .v{font-family:"Cinzel",serif;font-size:22px;margin-top:4px}
+.meta .v small{font-family:"Noto Sans Ethiopic",serif;font-size:10px;color:var(--muted);display:block}
+section{padding:12px 0 8px}
+h2{font-family:"Cinzel",serif;font-size:24px;margin:34px 0 6px}
+h2 small{display:block;font-family:"Noto Sans Ethiopic",serif;font-weight:400;font-size:11px;
+  color:var(--muted);margin-top:6px;letter-spacing:0}
+ul.ticks{list-style:none;padding:0;margin:14px 0 0}
+ul.ticks li{position:relative;padding:0 0 14px 26px;font-size:15.5px;line-height:1.55;color:#cfced6}
+ul.ticks li::before{content:"";position:absolute;left:0;top:7px;width:9px;height:9px;
+  border-radius:2px;background:var(--accent);box-shadow:0 0 10px rgba(129,209,240,.5)}
+.shot{border:1.5px solid var(--line);border-radius:12px;overflow:hidden;margin:18px 0 8px;
+  background:var(--surface)}
+.shot img{display:block;width:100%;height:auto}
+.cap{font-family:"JetBrains Mono",monospace;font-size:10.5px;color:var(--muted);
+  padding:10px 14px;border-top:1.5px solid var(--line)}
+.grid2{display:grid;gap:16px}
+@media(min-width:640px){.grid2{grid-template-columns:1fr 1fr}}
+.card{border:1.5px solid var(--line);border-radius:12px;padding:20px;background:var(--surface)}
+.card h3{font-family:"Cinzel",serif;font-size:17px;margin:0 0 6px}
+.card p{font-size:14px;color:#bfbec7;line-height:1.55;margin:0}
+.price{display:flex;align-items:baseline;gap:12px;margin:26px 0 4px}
+.price .n{font-family:"Cinzel",serif;font-size:40px}
+.price .cur{font-family:"JetBrains Mono",monospace;color:var(--secondary);font-size:13px}
+.price .note{font-size:13px;color:var(--muted)}
+footer{margin-top:44px;border-top:1.5px solid var(--line);padding:22px 0 40px;
+  font-family:"JetBrains Mono",monospace;font-size:10.5px;color:var(--muted);line-height:1.9}
+footer a{color:var(--accent);text-decoration:none}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <span class="sigil" aria-hidden="true">ጦ</span>
+  <div class="wordmark">FULBEK STUDY<small>የፈተና ዝግጅት</small></div>
+</header>
+
+<main class="wrap">
+<div class="hero">
+  <p class="eyebrow">Grade 12 · EUEE · 2017 E.C. (2025)</p>
+  <h1>Mathematics — the full paper.<br>And the solutions.<span class="am">የ12ኛ ክፍል ሂሳብ · ፈተናና መልስ</span></h1>
+  <p class="lede">The real <b>2017 E.C. (2025) Grade 12 Mathematics entrance exam</b>, Natural Science stream — all 50 questions exactly as they appeared, followed by the official answer key with the worked solution for every single one. One PDF. No guessing, no incomplete answer keys floating around Telegram.</p>
+  <div class="cta-row">
+    <a class="btn btn-primary" href="https://fulbek.com/browse">Get it on Fulbek
+      <small>በፉልበክ ይግዙ · ETB 249</small></a>
+    <a class="btn btn-ghost" href="#inside">What's inside
+      <small>ይኸው ይመልከቱ</small></a>
+  </div>
+  <div class="meta">
+    <div><div class="k">Questions</div><div class="v">50<small>MCQ</small></div></div>
+    <div><div class="k">Time</div><div class="v">120<small>minutes</small></div></div>
+    <div><div class="k">Marks</div><div class="v">50<small>1 mark each</small></div></div>
+    <div><div class="k">Pages</div><div class="v">24<small>paper + key</small></div></div>
+  </div>
+</div>
+
+<section id="inside">
+  <h2>What's inside<small>በፋይሉ ውስጥ</small></h2>
+  <ul class="ticks">
+    <li><b>Part 1 — the paper.</b> All 50 questions, both streams' common core (English, Maths, Aptitude) covered by the maths paper exactly as sat in 2017 E.C.</li>
+    <li><b>Part 2 — answers &amp; worked solutions.</b> Every question answered, with the reasoning written out — not just a letter.</li>
+    <li>Formulas kept intact: the paper is presented as high-resolution page scans so every equation, matrix and graph looks exactly as printed.</li>
+    <li>Prints clean on A4, reads clean on a phone.</li>
+  </ul>
+  <div class="shot"><img src="sample-question.png" alt="Question 1 from the 2025 Grade 12 Mathematics paper"><div class="cap">PART 1 · QUESTION 1 — the crop style every question is presented in</div></div>
+  <div class="shot"><img src="sample-solution.png" alt="Question 1 with its answer and worked solution"><div class="cap">PART 2 · QUESTION 1 — answer key + worked solution</div></div>
+</section>
+
+<section>
+  <h2>Who it's for<small>ለማን ነው</small></h2>
+  <div class="grid2">
+    <div class="card"><h3>Natural Science students</h3><p>Your stream's paper — the exact questions from the 2017 E.C. sitting, with the marking key the examiners used.</p></div>
+    <div class="card"><h3>Re-sitters &amp; grade 11 students</h3><p>You already know the topics. What you need is the real paper, timed, with worked solutions to check your reasoning against.</p></div>
+  </div>
+  <div class="price">
+    <span class="cur">ETB</span><span class="n">249</span>
+    <span class="note">Per file · instant download after payment in Fulbek</span>
+  </div>
+  <p class="lede" style="font-size:14px;color:var(--muted);margin-top:6px">Also in the pack: the 60-page study guide (199 ETB), the mock exam (149 ETB), and the exam-technique video (225 ETB). Bundle everything for 499 ETB.</p>
+</section>
+</main>
+
+<footer class="wrap">
+  <div>Fulbek · Ethiopian National Exam Practice Pack · 2027</div>
+  <div>Source: Ethiopian Grade 12 entrance exam, Mathematics, natural science, round 1, 2017 E.C.</div>
+  <div><a href="https://fulbek.com">fulbek.com</a></div>
+</footer>
+</body>
+</html>
